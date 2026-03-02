@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="skyBlueLight">#DEF3FF</color>
+    <color name="skyBlue">#38e8ff</color>
+    <color name="skyBlueDark">#5D9CC9</color>
+
+    <color name="blueLight">#85BEFF</color>
+    <color name="blue">#4885FE</color>
+    <color name="blueDark">#2563EB</color>
+
+    <color name="purpleLight">#C79FEF</color>
+    <color name="purple">#8F65D5</color>
+    <color name="purpleDark">#4d1195</color>
+
+    <color name="greenLight">#B5EF84</color>
+    <color name="green">#23d46a</color>
+    <color name="greenDark">#097E43</color>
+
+    <color name="redLight">#F9B4BB</color>
+    <color name="red">#FA6474</color>
+    <color name="redDark">#c33040</color>
+
+    <color name="yellow">#feea6e</color>
+
+    <color name="orange">#F97316</color>
+    <color name="orangeDark">#B33B26</color>
+
+    <color name="grayLight">#A2A2A2</color>
+    <color name="gray">#434550</color>
+    <color name="grayDark">#4B5563</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#1F2937</color>
+
+    <color name="button_selected_background">#23d46a</color> <!-- Green for selected -->
+    <color name="button_selected_text">#FFFFFF</color>     <!-- White text for selected -->
+    <color name="button_selected_icon">#FFFFFF</color>     <!-- White icon for selected -->
+
+    <color name="button_unselected_background">#FFFFFF</color> <!-- White for unselected -->
+    <color name="button_unselected_border">#BDBDBD</color>   <!-- Gray border for unselected -->
+    <color name="button_unselected_text">#757575</color>     <!-- Gray text for unselected -->
+    <color name="button_unselected_icon">#757575</color>     <!-- Gray icon for unselected -->
+
+    <color name="button_pressed_background">#DDDDDD</color> <!-- Light gray for pressed (optional) -->
+    <color name="button_disabled_background">#E0E0E0</color> <!-- Light gray for disabled -->
+    <color name="button_disabled_text">#BDBDBD</color>       <!-- Darker gray for disabled text -->
+    <color name="button_disabled_icon">#BDBDBD</color>       <!-- Darker gray for disabled icon -->
+</resources>
